@@ -1,0 +1,68 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  background-color: rgb(128, 106, 106);
+  color: ivory;
+  position: fixed;
+}
+
+.chat-container {
+  background-color: rgba(0, 0, 0, 0.205);
+  width: 100%;
+  height: calc(100% - 50px);
+  position: fixed;
+  overflow-y: scroll;
+}
+
+.chat-container::-webkit-scrollbar {
+  display: none;
+}
+
+.chat-box {
+  width: 100%;
+  height: max-content;
+  margin-top: 10px;
+  display: inline-block;
+  position: relative;
+}
+/* 
+.user-chat-box {
+  background: rgb(255, 0, 0);
+}
+.robot-chat-box {
+  background: rgb(255, 0, 0);
+} */
+
+.sender-icon {
+  width: 20px;
+  background: rgb(255, 255, 0);
+}
+
+.text-message {
+  width: fit-content;
+  max-width: calc(100% - 100px);
+  border-radius: 5px;
+  padding: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  align-items: center;
+}
+
+.user-text-message {
+  background: rgb(42, 44, 44);
+  position: absolute;
+  right: 0;
+  margin-left: calc(50px);
+}
+
+.robot-text-message {
+  background: rgb(36, 39, 34);
+  margin-left: 25px;
+}
+
+.user-icon {
+  position: absolute;
+  right: 0;
+}
